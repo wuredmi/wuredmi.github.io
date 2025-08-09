@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Photos on 吳小米工坊</title>
+    <link>https://wuredmi.github.io.git/tags/photos/</link>
+    <description>Recent content in Photos on 吳小米工坊</description>
+    <generator>Hugo</generator>
+    <language>zh-tw</language>
+    <lastBuildDate>Tue, 29 Oct 2019 10:07:47 +0800</lastBuildDate>
+    <atom:link href="https://wuredmi.github.io.git/tags/photos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How To Use Checklists To Improve Your UX</title>
+      <link>https://wuredmi.github.io.git/blog/post-1/</link>
+      <pubDate>Tue, 29 Oct 2019 10:07:47 +0800</pubDate>
+      <guid>https://wuredmi.github.io.git/blog/post-1/</guid>
+      <description>&lt;h1 id=&#34;大標題&#34;&gt;大標題&lt;/h1&gt;&#xA;&lt;h2 id=&#34;分段標題&#34;&gt;分段標題&lt;/h2&gt;&#xA;&lt;hr&gt;&#xA;&lt;h5 id=&#34;emphasis&#34;&gt;Emphasis&lt;/h5&gt;&#xA;&lt;p&gt;Emphasis, aka italics, with &lt;em&gt;asterisks&lt;/em&gt; or &lt;em&gt;underscores&lt;/em&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
